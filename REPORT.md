@@ -16,10 +16,16 @@ Proiettare immagini di volti allineati in un sottospazio PCA (calcolata via SVD)
 - Confrontare la soglia sulla varianza con la scelta su validation.
 - Discutere perché molta varianza spiegata non implica alta accuratezza.
 
-## Decisioni aperte
-- Dataset
-- Linguaggio
+## M1. Dati e preprocessing
+- **Dataset:** Extended Yale B, versione Kaggle `jensdhondt/extendedyaleb-cropped-full` (non ufficiale): 16.380 immagini, ritagliate automaticamente con un face detector, 28 soggetti. Usiamo solo la posa frontale P00. Da citare: la versione Kaggle e Georghiades et al. (2001).
+- **Linguaggio:** Python con NumPy.
+- **Preprocessing:** scala di grigi, ridimensionamento a 84×96 (bilineare), valori in [0, 1]. Escluse le immagini *Ambient* e le pose diverse da P00.
+- **Split:** 50% train, 20% validation, 30% test, stratificato per soggetto, seed 0.
+- **Leakage:** media ed eigenfaces si calcolano solo sul train; k si sceglie sulla validation.
+- **Da verificare sui dati:** numero di immagini caricate e dimensioni dei tre insiemi.
 
 ## Diario
 ### 24/12/2026
 Creata la struttura iniziale del repo.
+Scelti Extended Yale B e Python. Scritto il codice di M1 (`src/data.py`), non ancora eseguito sui dati.
+Aggiunto il download con `kagglehub`; cambiata la versione del dataset.
