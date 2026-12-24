@@ -9,4 +9,4 @@ Riconoscimento di volti con PCA/SVD e classificatore nearest neighbor.
 
 ## Uso
 1. `pip install -r requirements.txt`
-2. `python src/data.py`: al primo avvio scarica il dataset con `kagglehub` da [Kaggle](https://www.kaggle.com/datasets/jensdhondt/extendedyaleb-cropped-full).
+2. `python src/data.py`: al primo avvio scarica il dataset con `kagglehub` da [Kaggle](https://www.kaggle.com/datasets/tbourton/extyalebcroppedpng).

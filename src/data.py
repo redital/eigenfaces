@@ -6,8 +6,8 @@ import kagglehub
 import numpy as np
 from PIL import Image
 
-DATASET = "jensdhondt/extendedyaleb-cropped-full"
-# Esempio di nome atteso: yaleB11_P00A+035E-20 (solo posa frontale P00, niente Ambient)
+DATASET = "tbourton/extyalebcroppedpng"
+# Esempio di nome atteso: yaleB38_P00A+035E-20 (solo posa frontale P00, niente Ambient)
 NAME = re.compile(r"(yaleB\d+)_P00A([+-]\d+)E([+-]\d+)$")
 EXTENSIONS = {".pgm", ".png", ".jpg", ".jpeg"}
 SIZE = (84, 96)  # (larghezza, altezza)
